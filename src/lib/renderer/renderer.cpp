@@ -8,47 +8,47 @@ Texture *texture1 = nullptr;
 Texture *texture2 = nullptr;
 
 float vertices[] = {
-        -0.5f, -0.5f, -0.5f, 
-         0.5f, -0.5f, -0.5f,  
-         0.5f,  0.5f, -0.5f,  
-         0.5f,  0.5f, -0.5f,  
-        -0.5f,  0.5f, -0.5f, 
-        -0.5f, -0.5f, -0.5f, 
+        -0.5f, -0.5f, -0.5f, 1.0f, 0.5f, 0.31,
+         0.5f, -0.5f, -0.5f, 1.0f, 0.5f, 0.31,
+         0.5f,  0.5f, -0.5f, 1.0f, 0.5f, 0.31,
+         0.5f,  0.5f, -0.5f, 1.0f, 0.5f, 0.31,
+        -0.5f,  0.5f, -0.5f, 1.0f, 0.5f, 0.31,
+        -0.5f, -0.5f, -0.5f, 1.0f, 0.5f, 0.31,
 
-        -0.5f, -0.5f,  0.5f, 
-         0.5f, -0.5f,  0.5f,  
-         0.5f,  0.5f,  0.5f,  
-         0.5f,  0.5f,  0.5f,  
-        -0.5f,  0.5f,  0.5f, 
-        -0.5f, -0.5f,  0.5f, 
+        -0.5f, -0.5f,  0.5f, 1.0f, 0.5f, 0.31,
+         0.5f, -0.5f,  0.5f, 1.0f, 0.5f, 0.31,
+         0.5f,  0.5f,  0.5f, 1.0f, 0.5f, 0.31,
+         0.5f,  0.5f,  0.5f, 1.0f, 0.5f, 0.31,
+        -0.5f,  0.5f,  0.5f, 1.0f, 0.5f, 0.31,
+        -0.5f, -0.5f,  0.5f, 1.0f, 0.5f, 0.31,
 
-        -0.5f,  0.5f,  0.5f, 
-        -0.5f,  0.5f, -0.5f, 
-        -0.5f, -0.5f, -0.5f, 
-        -0.5f, -0.5f, -0.5f, 
-        -0.5f, -0.5f,  0.5f, 
-        -0.5f,  0.5f,  0.5f, 
+        -0.5f,  0.5f,  0.5f, 1.0f, 0.5f, 0.31,
+        -0.5f,  0.5f, -0.5f, 1.0f, 0.5f, 0.31,
+        -0.5f, -0.5f, -0.5f, 1.0f, 0.5f, 0.31,
+        -0.5f, -0.5f, -0.5f, 1.0f, 0.5f, 0.31,
+        -0.5f, -0.5f,  0.5f, 1.0f, 0.5f, 0.31,
+        -0.5f,  0.5f,  0.5f, 1.0f, 0.5f, 0.31,
 
-         0.5f,  0.5f,  0.5f,  
-         0.5f,  0.5f, -0.5f,  
-         0.5f, -0.5f, -0.5f,  
-         0.5f, -0.5f, -0.5f,  
-         0.5f, -0.5f,  0.5f,  
-         0.5f,  0.5f,  0.5f,  
+         0.5f,  0.5f,  0.5f, 1.0f, 0.5f, 0.31,
+         0.5f,  0.5f, -0.5f, 1.0f, 0.5f, 0.31,
+         0.5f, -0.5f, -0.5f, 1.0f, 0.5f, 0.31,
+         0.5f, -0.5f, -0.5f, 1.0f, 0.5f, 0.31,
+         0.5f, -0.5f,  0.5f, 1.0f, 0.5f, 0.31,
+         0.5f,  0.5f,  0.5f, 1.0f, 0.5f, 0.31,
 
-        -0.5f, -0.5f, -0.5f, 
-         0.5f, -0.5f, -0.5f,  
-         0.5f, -0.5f,  0.5f,  
-         0.5f, -0.5f,  0.5f,  
-        -0.5f, -0.5f,  0.5f, 
-        -0.5f, -0.5f, -0.5f, 
+        -0.5f, -0.5f, -0.5f, 1.0f, 0.5f, 0.31,
+         0.5f, -0.5f, -0.5f, 1.0f, 0.5f, 0.31,
+         0.5f, -0.5f,  0.5f, 1.0f, 0.5f, 0.31,
+         0.5f, -0.5f,  0.5f, 1.0f, 0.5f, 0.31,
+        -0.5f, -0.5f,  0.5f, 1.0f, 0.5f, 0.31,
+        -0.5f, -0.5f, -0.5f, 1.0f, 0.5f, 0.31,
 
-        -0.5f,  0.5f, -0.5f, 
-         0.5f,  0.5f, -0.5f,  
-         0.5f,  0.5f,  0.5f,  
-         0.5f,  0.5f,  0.5f,  
-        -0.5f,  0.5f,  0.5f, 
-        -0.5f,  0.5f, -0.5f, 
+        -0.5f,  0.5f, -0.5f, 1.0f, 0.5f, 0.31,
+         0.5f,  0.5f, -0.5f, 1.0f, 0.5f, 0.31,
+         0.5f,  0.5f,  0.5f, 1.0f, 0.5f, 0.31,
+         0.5f,  0.5f,  0.5f, 1.0f, 0.5f, 0.31,
+        -0.5f,  0.5f,  0.5f, 1.0f, 0.5f, 0.31,
+        -0.5f,  0.5f, -0.5f, 1.0f, 0.5f, 0.31,
     };
 unsigned int VBO, VAO, EBO;
 unsigned int lightVAO;
@@ -73,7 +73,7 @@ void Renderer::RenderFrame(const Camera &camera) {
   glDrawArrays(GL_TRIANGLES, 0, 36);
 
   lightShader->use();
-  lightShader->setVec3("objectColor", 1.0f, 0.5f, 0.31f);
+  // lightShader->setVec3("objectColor", 1.0f, 0.5f, 0.31f);
   lightShader->setVec3("lightColor", 1.0f, 1.0f, 1.0f);
   glBindVertexArray(lightVAO);
 
@@ -145,7 +145,11 @@ bool Renderer::Init() {
   glBufferData(GL_ARRAY_BUFFER, sizeof(vertices), vertices, GL_STATIC_DRAW);
 
   // Vertices mapping
-  glVertexAttribPointer(0, 3, GL_FLOAT, GL_FALSE, 3 * sizeof(float), (void *)0);
+  // Position
+  glVertexAttribPointer(0, 3, GL_FLOAT, GL_FALSE, 6 * sizeof(float), (void *)0);
+  glEnableVertexAttribArray(0);
+  // Color
+  glVertexAttribPointer(1, 3, GL_FLOAT, GL_FALSE, 6 * sizeof(float), (void *)3);
   glEnableVertexAttribArray(0);
 
   // Color mapping
@@ -155,12 +159,12 @@ bool Renderer::Init() {
 
   // glBindBuffer(GL_ARRAY_BUFFER, 0);
   // glBindVertexArray(0);
-
+  // Light VAO
   glGenVertexArrays(1, &lightVAO);
   glBindVertexArray(lightVAO);
   glBindBuffer(GL_ARRAY_BUFFER, VBO);
 
-  glVertexAttribPointer(0, 3, GL_FLOAT, GL_FALSE, 3 * sizeof(float), (void *)0);
+  glVertexAttribPointer(0, 3, GL_FLOAT, GL_FALSE, 6 * sizeof(float), (void *)0);
   glEnableVertexAttribArray(0);
   glBindVertexArray(0);
 
